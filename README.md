@@ -4,7 +4,7 @@ Làm video dọc TikTok, Reels, Shorts cho tiệm bạc **Ngọc Hiếu Láng Se
 
 **Mở:** https://sutuochua2026.github.io/xuong-video-bac/
 
-Bản hiện tại: **1.14.0**. Mỗi bản có thẻ (tag) `v<số bản>` trong kho; muốn quay lại bản cũ thì xem mục Tags.
+Bản hiện tại: **1.14.0**. Mỗi bản là một lần cập nhật (commit) ghi rõ số bản; bản cũ vẫn còn trong lịch sử Commits của kho, cần thì quay lại được.
 
 ## Các phiên bản
 
