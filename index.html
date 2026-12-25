@@ -8434,7 +8434,7 @@ async function apply(P,rep){
  {const e=P.f.slogan;if(e){const s=$('slogan'),o=[...s.options].find(o=>norm(o.textContent)===norm(e.v))||[...s.options].find(o=>norm(o.textContent).includes(norm(e.v)));
   if(o){s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));ok(`Câu chốt: ${o.textContent}`)}else no(`Câu chốt: không có "${e.v}". Chọn một trong: ${[...s.options].map(o=>o.textContent).join(', ')}`)}}
  const capsGen=$('caps').value.split('\n').map(s=>s.trim()).filter(Boolean);
- if(P.caps.length){$('caps').value=[...P.caps.map(x=>x.slice(0,60)),...capsGen.slice(P.caps.length)].join('\n');ok(`Chữ trên video: ${P.caps.length} câu theo phiếu`+(capsGen.length>P.caps.length?`, ${capsGen.length-P.caps.length} câu còn lại trang tự viết`:''))}
+ if(P.caps.length){$('caps').value=[...P.caps.map(x=>x.slice(0,60)),...capsGen.slice(P.caps.length)].join('\n');const n0=items.length?timeline().sc.length:0;ok(`Chữ trên video: ${Math.min(P.caps.length,n0||P.caps.length)} câu theo phiếu`+(n0>P.caps.length?`, ${n0-P.caps.length} cảnh còn lại dùng chữ trang tự viết`:''))}
  const hasVoice=!!(P.voice.hook||P.voice.cta||P.voice.scenes.some(Boolean));let voiced=false;
  if(hasVoice){if(!items.length)no('Lời đọc: chưa có ảnh. Chọn ảnh trước rồi bấm Áp dụng phiếu lại.');
   else{const n=timeline().sc.length,capsNow=$('caps').value.split('\n').map(s=>s.trim()).filter(Boolean),sc=[];
@@ -8446,7 +8446,7 @@ async function apply(P,rep){
    ok(`Lời đọc: mở đầu ${P.voice.hook?'có':'trống'}, ${have}/${n} cảnh có lời, kết ${P.voice.cta?'có':'trống'}`);
    if(P.voice.scenes.length>n)warn(`Phiếu có ${P.voice.scenes.length} lời cảnh nhưng video chỉ có ${n} cảnh (${items.length} ảnh/clip): bỏ các lời dư. Muốn đủ thì thêm ảnh hoặc bớt lời.`);
    if(miss.length)warn(`Cảnh ${miss.join(', ')} chưa có lời đọc. Video có ${n} cảnh.`);
-   if(n>items.length)warn(`Video có ${n} cảnh nhưng chỉ có ${items.length} ảnh/clip nên có ảnh được dùng lại. Muốn mỗi ảnh một cảnh thì chọn thêm ảnh hoặc đổi Số ảnh mỗi video.`)}}
+   if(n>items.length)warn(`Video có ${n} cảnh nhưng chỉ có ${items.length} ảnh/clip nên có ảnh được dùng lại. Muốn mỗi ảnh một cảnh thì chọn đủ ${n} ảnh.`)}}
  if(P.bad.length)warn(`Không hiểu ${P.bad.length} dòng, đã bỏ qua: ${P.bad.slice(0,3).map(x=>'"'+x.slice(0,40)+'"').join(', ')}`);
  try{post()}catch(e){}try{idle()}catch(e){}
  const auto=P.f.auto?norm(P.f.auto.v):'co';
