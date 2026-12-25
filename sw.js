@@ -1,5 +1,5 @@
-// Xưởng Video Bạc bản web 1.14.0: lấy bản mới trên mạng trước, mất mạng thì dùng bản đã lưu. Giọng máy tự lưu riêng.
-const C='xvb-web-1.14.0';
+// Xưởng Video Bạc bản web 1.15.0: lấy bản mới trên mạng trước, mất mạng thì dùng bản đã lưu. Giọng máy tự lưu riêng.
+const C='xvb-web-1.15.0';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);

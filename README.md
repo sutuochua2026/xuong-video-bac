@@ -4,9 +4,15 @@ Làm video dọc TikTok, Reels, Shorts cho tiệm bạc **Ngọc Hiếu Láng Se
 
 **Mở:** https://sutuochua2026.github.io/xuong-video-bac/
 
-Bản hiện tại: **1.14.0**. Mỗi bản là một lần cập nhật (commit) ghi rõ số bản; bản cũ vẫn còn trong lịch sử Commits của kho, cần thì quay lại được.
+Bản hiện tại: **1.15.0**. Mỗi bản là một lần cập nhật (commit) ghi rõ số bản; bản cũ vẫn còn trong lịch sử Commits của kho, cần thì quay lại được.
 
 ## Các phiên bản
+
+### 1.15.0 · 25-12-2026
+- 🖼 Kho ảnh của tiệm trên web: ảnh sản phẩm để sẵn trên GitHub, bấm chọn rồi Nạp, không cần chọn tệp hay kéo thả trên máy. Trợ lý AI làm video được khi chủ tiệm không ngồi ở máy.
+- Phiếu làm video có dòng Ảnh: ghi tên ảnh trong kho (cách nhau dấu phẩy), bấm Áp dụng là trang tự nạp ảnh rồi chọn hết tùy chọn.
+- Nút Ghi tên vào phiếu: chọn ảnh trong kho, bấm một cái là có dòng Ảnh trong phiếu.
+- Kho ảnh ban đầu: 3 ảnh dây chuyền bạc, 1 ảnh bông tai bạc (ảnh quảng cáo có logo tiệm).
 
 ### 1.14.0 · 25-12-2026
 - 📋 Phiếu làm video: dán một khối chữ là trang tự chọn loại món, kiểu video, khách, màu, hiệu ứng, mở đầu, kết thúc, chữ và lời đọc từng cảnh, rồi cho giọng máy đọc. Báo rõ chỗ nào chọn được (✓), chỗ nào sai tên (✗, kèm danh sách đúng).
