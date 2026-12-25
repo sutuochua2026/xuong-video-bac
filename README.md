@@ -1,0 +1,26 @@
+# Xưởng Video Bạc – bản web
+
+Làm video dọc TikTok, Reels, Shorts cho tiệm bạc **Ngọc Hiếu Láng Sen**, chạy ngay trong Chrome, không cần cài.
+
+**Mở:** https://sutuochua2026.github.io/xuong-video-bac/
+
+Bản hiện tại: **1.14.0**. Mỗi bản có thẻ (tag) `v<số bản>` trong kho; muốn quay lại bản cũ thì xem mục Tags.
+
+## Các phiên bản
+
+### 1.14.0 · 25-12-2026
+- 📋 Phiếu làm video: dán một khối chữ là trang tự chọn loại món, kiểu video, khách, màu, hiệu ứng, mở đầu, kết thúc, chữ và lời đọc từng cảnh, rồi cho giọng máy đọc. Báo rõ chỗ nào chọn được (✓), chỗ nào sai tên (✗, kèm danh sách đúng).
+- 10 phiếu mẫu theo công thức: Hàng mới về, Quà tặng mẹ, Tặng người yêu, Quà cho bé, Nhẫn nam, Hướng dẫn, Hậu trường, Tết lễ, Hoài niệm, Khuyến mãi (chỉ khi có ưu đãi thật).
+- Nút Chép phiếu từ trang: lấy toàn bộ lựa chọn đang có thành phiếu để lưu làm mẫu hoặc gửi báo cáo.
+- Lọc câu hứa hẹn chưa kiểm chứng (Số lượng có hạn, kẻo hết, ít xỉn hơn, chắc tay hơn, ưu đãi tự đặt...) khỏi chữ trên video và bài đăng. Kho kịch bản đã bỏ 28 câu và sửa 10 câu loại này.
+- Trang ghi số bản và có nút Có gì mới; vừa lên bản mới thì báo một lần.
+
+### 1.13.0 · 25-12-2026
+- Bản web đầu tiên trên GitHub: chạy ngay trong Chrome, không cần cài; video lưu vào thư mục Tải xuống.
+- Kịch bản: AI Gemini (mã khóa lưu trong trình duyệt), Dán kịch bản, hoặc Tự viết từng cảnh.
+- Giọng máy đọc tiếng Việt ngay trong trang (tải khoảng 75 MB lần đầu rồi dùng lại).
+
+## Ghi chú
+- Video lưu vào thư mục Tải xuống của máy. Giọng máy (Piper, tiếng Việt, CC BY 4.0) tải khoảng 75 MB lần đầu rồi dùng lại.
+- Mã khóa Gemini (nếu dùng AI) chỉ lưu trong trình duyệt đã dán, không nằm trong kho này.
+- Kho này do Claude dựng từ mã nguồn phần mềm Xưởng Video Bạc của anh Hiếu; sửa ở mã nguồn rồi dựng lại, không sửa tay các tệp ở đây.

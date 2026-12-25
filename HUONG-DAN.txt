@@ -1,4 +1,4 @@
-﻿XƯỞNG VIDEO BẠC – BẢN WEB 1.13.0 (chạy trong Chrome, không cần cài)
+﻿XƯỞNG VIDEO BẠC – BẢN WEB 1.14.0 (chạy trong Chrome, không cần cài)
 =====================================================================
 
 ĐỊA CHỈ SAU KHI ĐƯA LÊN GITHUB PAGES
@@ -11,6 +11,7 @@
   3. Settings → Pages → Deploy from a branch → main → / (root) → Save. Chờ 1–3 phút.
 
 BẢN WEB LÀM ĐƯỢC
+  - Phiếu làm video: dán một khối chữ là trang tự chọn hết tùy chọn, chữ và lời đọc (có 10 phiếu mẫu theo công thức).
   - Chọn ảnh, clip; kiểu video; chữ trên video (kho hơn 15.000 câu có sẵn); hiệu ứng; nhạc nền.
   - Kịch bản: AI Gemini viết theo ảnh (cần mã khóa, chủ tiệm dán một lần trên trình duyệt đó),
     hoặc Dán kịch bản (mỗi dòng một lời đọc), hoặc Tự viết từng cảnh.
