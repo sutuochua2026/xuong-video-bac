@@ -4,9 +4,14 @@ Làm video dọc TikTok, Reels, Shorts cho tiệm bạc **Ngọc Hiếu Láng Se
 
 **Mở:** https://sutuochua2026.github.io/xuong-video-bac/
 
-Bản hiện tại: **1.15.1**. Mỗi bản là một lần cập nhật (commit) ghi rõ số bản; bản cũ vẫn còn trong lịch sử Commits của kho, cần thì quay lại được.
+Bản hiện tại: **1.16.0**. Mỗi bản là một lần cập nhật (commit) ghi rõ số bản; bản cũ vẫn còn trong lịch sử Commits của kho, cần thì quay lại được.
 
 ## Các phiên bản
+
+### 1.16.0 · 25-12-2026
+- 📤 Chủ tiệm đưa ảnh, clip từ điện thoại lên Kho ảnh ngay trên trang (mở bằng Chrome trên điện thoại, chọn từ thư viện ảnh). Cần dán khóa GitHub một lần. Ảnh tự thu nhỏ cho nhẹ, clip tối đa 50 MB.
+- Kho ảnh đọc thẳng từ GitHub nên ảnh vừa đưa lên hiện ngay, có nhãn MỚI và mục lọc Mới; nút Tải lại kho.
+- Phiếu ghi "Ảnh: lô mới nhất" là lấy hết lô ảnh, clip vừa đưa lên: chủ tiệm giao việc thẳng cho Archer, không cần qua Claude.
 
 ### 1.15.1 · 25-12-2026
 - Kho ảnh nhận cả clip video (có dấu ▶): chọn chung với ảnh, nạp thẳng vào video đang dựng.
